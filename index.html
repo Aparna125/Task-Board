@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskBoard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="header">
+        <div>
+            <h2>Task Board</h2>
+        </div>
+
+        <div id="taskCounts">
+            <div class="count-box">
+                <h4>Total</h4>
+                <p id="total">0</p>
+            </div>
+
+            <div class="count-box">
+                <h4>Completed</h4>
+                <p id="completed">0</p>
+            </div>
+
+            <button id="darkModeButton">Dark Mode</button>
+        </div>
+    </header>
+
+    <section id="toolbar">
+        <div id="taskInputContainer">
+            <input type="text" id="taskInput" placeholder="Enter a task">
+
+            <select id="prioritySelect">
+                <option value="low">Low</option>
+                <option value="medium" selected>Medium</option>
+                <option value="high">High</option>
+            </select>
+
+            <button id="addTaskButton">Add Task</button>
+        </div>
+
+        <div id="searchbox">
+            <input type="text" id="searchInput" placeholder="Search tasks">
+
+            <select id="priorityFilter">
+                <option value="all">All Priorities</option>
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+            </select>
+
+            <button id="searchButton">Search</button>
+        </div>
+    </section>
+
+    <main id="tasks">
+
+        <section class="column" data-status="todo">
+            <h3>
+                To Do
+                <span id="toDoCount">0</span>
+            </h3>
+
+            <div id="toDoTasks" class="task-container"></div>
+        </section>
+
+        <section class="column" data-status="progress">
+            <h3>
+                In Progress
+                <span id="progressCount">0</span>
+            </h3>
+
+            <div id="progressTasks" class="task-container"></div>
+        </section>
+
+        <section class="column" data-status="done">
+            <h3>
+                Done
+                <span id="doneCount">0</span>
+            </h3>
+
+            <div id="doneTasks" class="task-container"></div>
+        </section>
+
+    </main>
+
+    <div id="clearDoneContainer">
+        <button id="clearDoneButton">Clear Done</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
